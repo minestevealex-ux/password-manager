@@ -1,0 +1,20 @@
+((venv) ) harshithj@Harshiths-MacBook-Air fernetpasswordmanager % touch .gitignore
+((venv) ) harshithj@Harshiths-MacBook-Air fernetpasswordmanager % venv/
+build/
+dist/
+__pycache__/
+*.spec
+
+key.key
+passwords.json
+master.hash
+zsh: permission denied: venv/
+zsh: permission denied: build/
+zsh: permission denied: dist/
+zsh: no such file or directory: __pycache__/
+zsh: command not found: PasswordManager.spec
+zsh: command not found: key.key
+zsh: command not found: passwords.json
+zsh: command not found: master.hash
+((venv) ) harshithj@Harshiths-MacBook-Air fernetpasswordmanager % 
+
